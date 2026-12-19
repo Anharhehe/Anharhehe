@@ -2,7 +2,7 @@
 
 # 🧠 Anhar Munir
 
-**Full Stack Developer · AI/ML Engineer · Embedded Systems & IoT · Final Year @ FAST-NUCES Islamabad**
+**Full Stack Developer · AI/ML Engineer · Embedded Systems & IoT**
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-anharhehe.site-1a1a2e?style=for-the-badge&logoColor=white)](https://anharhehe.site)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/m-anhar-munir-b736252b9)
